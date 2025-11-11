@@ -7,7 +7,7 @@ public with sharing class Calculator {
         integer sum = a + b + c;
     
         System.debug('The sum is: ' + sum);
-        System.debug('Changes made in Calculator class');
+        //System.debug('Changes made in Calculator class');
         return sum;
 
     }

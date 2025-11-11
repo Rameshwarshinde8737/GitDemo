@@ -1,9 +1,11 @@
 public with sharing class Calculator {
-    public integer addTwoNumbers() 
+    public integer addThreeNumbers() 
     {
         integer a = 5;
         integer b = 10;
-        integer sum = a + b;
+        integer c=20;
+        integer sum = a + b + c;
+    
         System.debug('The sum is: ' + sum);
         return sum;
 
